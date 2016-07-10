@@ -20,7 +20,7 @@
 alert("アラート");
 </script>`
 
-* **コンソールログ**
+##### コンソールログ
 `<script type="text/javascript">
 console.log("コンソールログ");
 </script>`
@@ -29,23 +29,23 @@ console.log("コンソールログ");
 
 ### jQueryを使ってjsを書いてみよう
 
-**コンソールログ$**
+##### コンソールログ$
 `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
 <script type="text/javascript">
 console.log($);
 </script>`
 
-**コンソールログ$("wrapper")**
+##### コンソールログ$("wrapper")
 `<script type="text/javascript">
 console.log($("#wrapper"));
 </script>`
 
-**hide()**
+##### hide()
 `<script type="text/javascript">
 $("#wrapper").hide();
 </script>`
 
-**fadeIn()**
+##### fadeIn()
 `<script type="text/javascript">
 $("#wrapper").hide();
 $("#wrapper").fadeIn(1000);
@@ -55,7 +55,7 @@ $("#wrapper").fadeIn(1000);
 ### モーダル
 * [http://kwski.net/jquery/787/](http://kwski.net/jquery/787/)
 
-**jsを追加で記入**
+##### jsを追加で記入
 `<script src="jquery.leanModal.min.js" type="text/javascript">
 <script type="text/javascript">
 $(function() {
@@ -68,13 +68,13 @@ $(function() {
 </script>`
 
 
-**htmlを追加**
+##### htmlを追加
 `<div id="modal1" class="modal">
 <div class="modalInner"><img src="images/work01.jpg"></div>
 </div>
 <div id="lean_overlay"></div>`
 
-**cssを追加**
+##### cssを追加
 `.mocal{
   background: none repeat scroll 0 0 #FFFFFF;
   box-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
