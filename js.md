@@ -70,7 +70,10 @@ $(function() {
 
 ##### htmlを追加
 
-
+> <div id="modal1" class="modal">
+> <div class="modalInner"><img src="images/work01.jpg"></div>
+> </div>
+> <div id="lean_overlay"></div>
 
 
 ##### cssを追加
