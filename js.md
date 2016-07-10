@@ -15,7 +15,7 @@
 
 ### jsを書いてみよう
 
-* **アラート**
+#### アラート**
 `<script type="text/javascript">
 alert("アラート");
 </script>`
