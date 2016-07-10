@@ -70,10 +70,10 @@ $(function() {
 
 ##### htmlを追加
 
-> <div id="modal1" class="modal">
-> <div class="modalInner"><img src="images/work01.jpg"></div>
-> </div>
-> <div id="lean_overlay"></div>
+`<div id="modal1" class="modal">`
+` <div class="modalInner"><img src="images/work01.jpg"></div>`
+`</div>`
+`<div id="lean_overlay"></div>`
 
 
 ##### cssを追加
@@ -97,3 +97,20 @@ $(function() {
 ### ページトップへ
 
 * [http://makasete-web.net/gototop-scroll]
+
+`<p class="pagetop"><a href="#wrap">トップ</a></p>`
+
+`$(document).ready(function() {
+  var pagetop = $('.pagetop');
+    $(window).scroll(function () {
+       if ($(this).scrollTop() > 100) {
+            pagetop.fadeIn();
+       } else {
+            pagetop.fadeOut();
+            }
+       });
+       pagetop.click(function () {
+           $('body, html').animate({ scrollTop: 0 }, 500);
+              return false;
+   });
+});`
