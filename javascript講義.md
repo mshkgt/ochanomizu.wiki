@@ -7,9 +7,9 @@
 
 ### jQuery
 
-[https://jquery.com/](https://jquery.com/)
-[jQuery日本語リファレンス](http://semooh.jp/jquery/)
-[jQueryを提供しているページ](https://developers.google.com/speed/libraries/#jquery)
+* [https://jquery.com/](https://jquery.com/)
+* [jQuery日本語リファレンス](http://semooh.jp/jquery/)
+* [jQueryを提供しているページ](https://developers.google.com/speed/libraries/#jquery)
 
-
+`<script src="https://ajax.googleapis.com/ajax/libs/angular_material/1.1.0-rc.5/angular-material.min.js"></script>`
 
