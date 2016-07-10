@@ -72,7 +72,7 @@ $(function() {
 
 `<div id="modal1" class="modal">
 <div class="modalInner"></div>
-/div>
+</div>
 <div id="lean_overlay"></div>`
 
 
