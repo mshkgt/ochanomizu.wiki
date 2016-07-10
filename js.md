@@ -15,12 +15,12 @@
 
 ### jsを書いてみよう
 
-**アラート**
+* **アラート**
 `<script type="text/javascript">
 alert("アラート");
 </script>`
 
-**コンソールログ**
+* **コンソールログ**
 `<script type="text/javascript">
 console.log("コンソールログ");
 </script>`
