@@ -95,3 +95,5 @@ $(function() {
 }`
 
 ### ページトップへ
+
+* [http://makasete-web.net/gototop-scroll]
