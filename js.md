@@ -11,7 +11,7 @@
 * [jQuery日本語リファレンス](http://semooh.jp/jquery/)
 * [Google CDN](https://developers.google.com/speed/libraries/#jquery)
 
-`<script src="https://ajax.googleapis.com/ajax/libs/angular_material/1.1.0-rc.5/angular-material.min.js"></script>`
+`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>`
 
 ### jsを書いてみよう
 `<script type="text/javascript">
@@ -26,11 +26,21 @@ console.log("コンソールログ");
 ### jQueryを使ってjsを書いてみよう
 
 
-`<script type="text/javascript">
+`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
+<script type="text/javascript">
 console.log($);
 </script>`
 
 
 `<script type="text/javascript">
 console.log($("#wrapper"));
+</script>`
+
+`<script type="text/javascript">
+$("#wrapper").hide();
+</script>`
+
+`<script type="text/javascript">
+$("#wrapper").hide();
+$("#wrapper").fadeIn(1000);
 </script>`
