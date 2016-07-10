@@ -59,7 +59,7 @@ $("#wrapper").fadeIn(1000);
 `<script src="jquery.leanModal.min.js" type="text/javascript">
 <script type="text/javascript">
 $(function() {
-    $( 'a[rel*=leanModal]').leanModal({
+    $( "a[rel*=leanModal]").leanModal({
         top: 40,                     // モーダルウィンドウの縦位置を指定
         overlay : 0.5,               // 背面の透明度 
         closeButton: ".modal_close"  // 閉じるボタンのCSS classを指定
