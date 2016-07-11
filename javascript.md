@@ -11,7 +11,9 @@
 * [jQuery日本語リファレンス](http://semooh.jp/jquery/)
 * [Google CDN](https://developers.google.com/speed/libraries/#jquery)
 
-`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>`
+```
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
+```
 
 ### jsを書いてみよう
 
@@ -23,24 +25,30 @@ alert("アラート");
 ```
 
 ##### コンソールログ
-`<script type="text/javascript">
+```
+<script type="text/javascript">
 console.log("コンソールログ");
-</script>`
+</script>
+```
 
 
 
 ### jQueryを使ってjsを書いてみよう
 
 ##### コンソールログ$
-`<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
+```
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
 <script type="text/javascript">
 console.log($);
-</script>`
+</script>
+```
 
 ##### コンソールログ$("wrapper")
-`<script type="text/javascript">
+```
+<script type="text/javascript">
 console.log($("#wrapper"));
-</script>`
+</script>
+```
 
 ##### hide()
 `<script type="text/javascript">
@@ -58,7 +66,8 @@ $("#wrapper").fadeIn(1000);
 * [http://kwski.net/jquery/787/](http://kwski.net/jquery/787/)
 
 ##### jsを追加で記入
-`<script src="jquery.leanModal.min.js" type="text/javascript">
+```
+<script src="jquery.leanModal.min.js" type="text/javascript">
 <script type="text/javascript">
 $(function() {
     $( "a[rel*=leanModal]").leanModal({
@@ -67,7 +76,8 @@ $(function() {
         closeButton: ".modal_close"  // 閉じるボタンのCSS classを指定
     });
 }); 
-</script>`
+</script>
+```
 
 
 ##### htmlを追加
@@ -77,7 +87,8 @@ $(function() {
 
 
 ##### cssを追加
-`.mocal{
+```
+.mocal{
   background: none repeat scroll 0 0 #FFFFFF;
   box-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
   display: none;
@@ -92,15 +103,19 @@ $(function() {
   width: 100%;
   background: #000;
   display: none;
-}`
+}
+```
 
 ### ページトップへ
 
 * [http://makasete-web.net/gototop-scroll]
 
-`<p class="pagetop"><a href="#wrap">トップ</a></p>`
+```
+<p class="pagetop"><a href="#wrap">トップ</a></p>`
+```
 
-`$(document).ready(function() {
+```
+$(document).ready(function() {
   var pagetop = $('.pagetop');
     $(window).scroll(function () {
        if ($(this).scrollTop() > 100) {
@@ -113,4 +128,5 @@ $(function() {
            $('body, html').animate({ scrollTop: 0 }, 500);
               return false;
    });
-});`
+});
+```
