@@ -100,8 +100,8 @@ $(function() {
   display: none;
   padding: 30px;
   width: 780px;
- }`
-`#lean_overlay{
+ }
+#lean_overlay{
   position: fixed; z-index:100; 
   top: 0px;
   left: 0px;
