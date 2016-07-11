@@ -16,9 +16,11 @@
 ### jsを書いてみよう
 
 ##### アラート
-`<script type="text/javascript">
+```
+<script type="text/javascript">
 alert("アラート");
-</script>`
+</script>
+```
 
 ##### コンソールログ
 `<script type="text/javascript">
